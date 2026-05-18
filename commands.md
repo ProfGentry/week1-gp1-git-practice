@@ -1,0 +1,8 @@
+# Git Commands Practiced
+- git --version
+- git config --global user.name
+- git config --global user.email
+- git init
+- git status
+- git add
+- git commit
